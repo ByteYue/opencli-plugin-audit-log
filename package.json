@@ -1,0 +1,9 @@
+{
+  "name": "opencli-plugin-audit-log",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "OpenCLI plugin: Automatic command audit logging via lifecycle hooks",
+  "peerDependencies": {
+    "@jackwener/opencli": ">=1.3.0"
+  }
+}
